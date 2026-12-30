@@ -1,0 +1,19 @@
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:#070812;color:#f5f5ff}
+a{color:#8bffce}.wrap{max-width:1080px;margin:0 auto;padding:48px 20px 80px}
+.badge{display:inline-block;padding:6px 12px;border:1px solid #34345e;border-radius:999px;color:#b9b9ff;font-size:13px}
+h1{font-size:clamp(42px,7vw,76px);line-height:.95;margin:18px 0}h1 span{background:linear-gradient(90deg,#8bffce,#7dd3fc,#c084fc);-webkit-background-clip:text;color:transparent}
+.sub{font-size:20px;color:#c7c7e8;max-width:720px;line-height:1.5}
+.card{background:#101024;border:1px solid #26264a;border-radius:24px;padding:24px;margin-top:28px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:720px){.grid{grid-template-columns:1fr}}
+label{font-size:13px;color:#a5a5d6;display:block;margin-bottom:6px}
+input{width:100%;padding:14px 16px;border-radius:14px;border:1px solid #34345e;background:#0a0a1c;color:white;font-size:16px}
+button{cursor:pointer;border:0;border-radius:14px;padding:15px 22px;font-weight:800;font-size:16px;background:linear-gradient(90deg,#8bffce,#7dd3fc);color:#06121a}
+button.secondary{background:#1c1c38;color:#fff;border:1px solid #34345e}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px;align-items:center}
+.score{display:flex;gap:24px;align-items:center;flex-wrap:wrap}.big{font-size:88px;font-weight:900;line-height:1}
+.bar{height:12px;background:#222244;border-radius:999px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#f87171,#facc15,#8bffce)}
+.personas{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:18px}
+.persona{background:#0a0a1c;border:1px solid #26264a;border-radius:18px;padding:16px}.persona.win{border-color:#8bffce}.persona.lose{border-color:#f87171}
+.pill{display:inline-block;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:800}.win .pill{background:#123b2a;color:#8bffce}.lose .pill{background:#3b1220;color:#fda4af}
+.fix{padding:12px 0;border-bottom:1px solid #222244}.muted{color:#a5a5d6}.error{color:#fda4af}
+footer{margin-top:40px;color:#7777a8;font-size:14px}
